@@ -55,7 +55,7 @@ code{font-size:.9em}mark{background:#ffe08a;color:#000}nav{font-size:.95rem;marg
 <h2>Backups and encrypted backups</h2>
 <p>A backup is a file created on your device; you decide where to keep it or who to send it to. A standard backup is not encrypted: anyone who has the file can read it.</p>
 <p>An encrypted backup is protected with a password you choose (AES-256 encryption). We do not store that password and have no way to recover it: if you forget it, the backup cannot be opened. If you turn on automatic encrypted backups, the password is kept in your device's keychain.</p>
-<p>Pins in the "Offline Mode" section are stored encrypted on the device with their own PIN. If you forget it, they cannot be recovered.</p>
+<p>Pins in the "Offline Mode" section are stored encrypted on the device with their own PIN. For "Forgot the PIN?", the app also keeps in that device's keychain a copy of the section's key and the number of digits of the PIN: the copy can only be read with Face ID, Touch ID or the device passcode, never leaves the device or goes into backups, and iOS deletes it if you remove the passcode. On another device, if you forget the PIN, they cannot be recovered.</p>
 <h2>When you share something</h2>
 <p>When you share an image, a PDF notebook, a pins file or a backup, you choose the destination in the system share sheet. What you share is then subject to the service you use (for example WhatsApp, Mail or Instagram).</p>
 <p>The WhatsApp button next to a phone number opens a WhatsApp link (wa.me) with that number; from there, WhatsApp's own policy applies. Links, phone numbers and email addresses you tap open in the corresponding system app.</p>
